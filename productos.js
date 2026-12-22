@@ -45,7 +45,7 @@ const productos = [
     envio: 'Local e internacional',
     opciones: [
       { texto: 'Sonic Stratocaster HT · Roja (4.9★)', precio: 968990, envio: 'Envío local · con cupón', url: 'https://meli.la/17U8ZCJ' },
-      { texto: 'Debut Stratocaster HT HSS · Negra', precio: 978592, envio: 'Internacional · con cupón', url: 'https://meli.la/1QiByAx' },
+      { texto: 'Debut Stratocaster HT HSS · Negra', precio: 860000, envio: 'Internacional · con cupón', url: 'https://meli.la/29LLxun' },
       { texto: 'Mini Stratocaster HT · Negra', precio: 988961, envio: 'Con cupón', url: 'https://meli.la/1DxEafh' }
     ]
   },
