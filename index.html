@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Música, Audio y Tech Recomendados</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <h1>Música, Audio y Tech Recomendados</h1>
+      <form>
+        <input type="search" id="buscador" placeholder="Buscar productos...">
+      </form>
+      <ul>
+        <li><a href="aviso.html">Aviso de afiliados</a></li>
+        <li><a href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer">TikTok</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h2>Equipos de música, sonido y tecnología</h2>
+      <p>Selección probada en vivo y en casa, más recomendados en Mercado Libre Colombia.</p>
+    </section>
+
+    <section class="destacados">
+      <h2>Destacados que uso en vivo y en mi estudio</h2>
+      <div class="tarjetas" id="destacados"></div>
+    </section>
+
+    <section class="catalogo">
+      <h2>Catálogo completo</h2>
+      <div class="filtros">
+        <button class="active" data-categoria="todo">Todo</button>
+        <button data-categoria="guitarras">Guitarras</button>
+        <button data-categoria="pedales">Pedales</button>
+        <button data-categoria="audio-y-sonido">Audio y sonido</button>
+        <button data-categoria="cables-y-accesorios">Cables y accesorios</button>
+        <button data-categoria="tecnologia-y-pc">Tecnología y PC</button>
+        <select id="orden" aria-label="Ordenar productos">
+          <option value="destacados">Destacados</option>
+          <option value="menor-precio">Menor precio</option>
+          <option value="mayor-precio">Mayor precio</option>
+        </select>
+      </div>
+      <div class="tarjetas" id="catalogo"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Algunos enlaces de esta página son de afiliado de Mercado Libre Colombia. Al hacer clic serás redirigido a Mercado Libre y, si compras, este sitio recibe una comisión sin costo adicional para ti. <a href="aviso.html">Leer aviso completo</a>.</p>
+  </footer>
+
+  <script src="productos.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
