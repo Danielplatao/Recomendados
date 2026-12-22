@@ -17,7 +17,7 @@ const productos = [
     imagenes: ['img/telecaster-1.jpg', 'img/telecaster-2.jpg', 'img/telecaster-3.jpg'],
     etiqueta: 'La uso en vivo',
     nota: 'He tocado en vivo con la Squier Telecaster y responde súper bien en afinación y comodidad. Aquí tienes varias gamas desde la Debut hasta la Affinity (el precio varía según serie y color).',
-    enStock: true,
+    enStock: false,
     destacado: true,
     envio: 'Envío local',
     opciones: [
@@ -56,7 +56,7 @@ const productos = [
     imagenes: ['img/booster-1.jpg', 'img/booster-2.jpg', 'img/booster-3.jpg'],
     etiqueta: 'Lo uso en vivo · True Bypass',
     nota: 'Compacto, analógico y true bypass. Lo uso en vivo para levantar solos o darle más cuerpo al sonido limpio sin ocupar casi espacio.',
-    enStock: true,
+    enStock: false,
     destacado: true,
     envio: 'Envío gratis internacional',
     opciones: [
@@ -76,7 +76,7 @@ const productos = [
     imagenes: ['img/wah-1.jpg', 'img/wah-2.jpg', 'img/wah-3.jpg'],
     etiqueta: 'Wah y volumen',
     nota: 'Pedal compacto con efecto Wah-Wah y control firme bajo el pie. Opciones más económicas disponibles en Mercado Libre.',
-    enStock: true,
+    enStock: false,
     destacado: true,
     envio: 'Envío internacional',
     opciones: [
@@ -93,7 +93,7 @@ const productos = [
     imagenes: ['img/monitor-1.jpg', 'img/monitor-2.jpg', 'img/monitor-3.jpg'],
     etiqueta: 'Lo uso en mi PC · Más vendido',
     nota: 'Es el que uso todos los días en mi PC. Buena fluidez y espacio cómodo de 27 pulgadas para trabajar con dos ventanas abiertas.',
-    enStock: true,
+    enStock: false,
     destacado: true,
     envio: 'Envío local',
     opciones: [
@@ -108,7 +108,7 @@ const productos = [
     imagenes: ['img/maono-1.jpg', 'img/maono-2.jpg', 'img/maono-3.jpg'],
     etiqueta: 'Con el que grabo',
     nota: 'Es el micrófono dinámico que uso en casa para grabar videos. Capta la voz de frente reduciendo el eco y el ruido del cuarto. Disponible con base pequeña o brazo articulado.',
-    enStock: true,
+    enStock: false,
     destacado: true,
     envio: 'Envío gratis internacional',
     opciones: [
